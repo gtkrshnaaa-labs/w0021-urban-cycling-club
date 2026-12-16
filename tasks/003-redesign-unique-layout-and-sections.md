@@ -2,7 +2,7 @@
 id: "003"
 title: "Redesign unique layout and section architecture"
 type: "refactor"
-status: "in-progress"
+status: "done"
 created_at: "2026-12-17"
 updated_at: "2026-12-17"
 ---
@@ -19,5 +19,5 @@ repeat any existing design in the lab.
 - [x] New typography pairing and visual palette applied through bespoke CSS
 - [x] Catalog, detail, journal, info, modal, and drawer restructured
 - [x] Playwright suite and axe checks pass
-- [ ] Verification evidence recaptured at revision 2 with 100/100
-- [ ] Pushed to devv and main
+- [x] Verification evidence recaptured at revision 2 with 100/100
+- [x] Pushed to devv and main

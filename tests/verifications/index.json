@@ -1,15 +1,15 @@
 {
   "schema": "verification-index/v1",
   "project": "Cadence Urban Cycling Club",
-  "updated_at": "2026-12-16T12:40:51.302402Z",
+  "updated_at": "2026-12-16T21:59:33.110173Z",
   "packages": [
     {
       "id": "task-002-urban-cycling-club",
       "path": "tasks/task-002-urban-cycling-club",
       "status": "verified",
-      "revision": 1,
+      "revision": 2,
       "score": 100,
-      "seal": "ca01a16947c4c7a819f99b0d46c03a3f7a4b2cdea4cc47f850c8b49e33c097a8"
+      "seal": "dd8f8ca45d62a06e0d0d74d709b9f5c0f5ff80dab0ee2dd438638e6cac194d5f"
     }
   ]
 }

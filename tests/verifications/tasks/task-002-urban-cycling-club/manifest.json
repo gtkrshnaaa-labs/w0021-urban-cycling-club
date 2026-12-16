@@ -26,16 +26,16 @@
     "title": "Cadence Urban Cycling Club complete site from PRD",
     "summary": "Design stock urban cycling club site with route catalog, ride schedule, journal, join info, and ride plan tray.",
     "status": "verified",
-    "revision": 1,
-    "created_at": "2026-12-16T12:40:49.735306Z",
-    "sealed_at": "2026-12-16T12:40:49.735306Z"
+    "revision": 2,
+    "created_at": "2026-12-16T21:59:31.164723Z",
+    "sealed_at": "2026-12-16T21:59:31.164723Z"
   },
   "project": {
     "name": "Cadence Urban Cycling Club",
     "path": "w0021-urban-cycling-club",
     "branch": "devv",
-    "commit": "e2871ca6cf532be6ddbb9085b3c8567a5aa8804d",
-    "task_file": "tasks/003-unique-original-redesign.md"
+    "commit": "4362de81f0b0312465ee7c6698d9f97fd362d12e",
+    "task_file": "tasks/003-redesign-unique-layout-and-sections.md"
   },
   "environment": {
     "delivery": "Static site plus Docker nginx bundle",
@@ -50,8 +50,8 @@
   "tests": {
     "command": "npx playwright test --config tests/playwright.config.js",
     "spec": "tests/e2e/site.spec.js",
-    "expected": 11,
-    "passed": 11,
+    "expected": 10,
+    "passed": 10,
     "failed": 0,
     "flaky": 0
   },
@@ -76,7 +76,7 @@
     {
       "id": "home-desktop",
       "file": "01-home-desktop.jpg",
-      "relativePath": "screenshots/run-001/01-home-desktop.jpg",
+      "relativePath": "screenshots/run-002/01-home-desktop.jpg",
       "state": "desktop",
       "page": "/",
       "feature": "home",
@@ -90,13 +90,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "bc93eaa673ec62bc96a3a3cd968c40175dc0203ff4b407e75e16f671b364e0e3",
-      "bytes": 417265
+      "sha256": "d67ada95bb2dcd82d6e1ea8c4396d56322d46b2b177a0a315c748d29223f4d17",
+      "bytes": 444049
     },
     {
       "id": "home-mobile",
       "file": "02-home-mobile.jpg",
-      "relativePath": "screenshots/run-001/02-home-mobile.jpg",
+      "relativePath": "screenshots/run-002/02-home-mobile.jpg",
       "state": "mobile",
       "page": "/",
       "feature": "home",
@@ -110,13 +110,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "f47264636ac4a68edd12ca42ee66afbead506e03a9feb8349bcd6f4cab84a7f4",
-      "bytes": 275363
+      "sha256": "2c9cca47ad254d0b30fcdbab2a6c17b510dcae1e53026133c4778f321b46344a",
+      "bytes": 274636
     },
     {
       "id": "catalog-desktop",
       "file": "03-catalog-desktop.jpg",
-      "relativePath": "screenshots/run-001/03-catalog-desktop.jpg",
+      "relativePath": "screenshots/run-002/03-catalog-desktop.jpg",
       "state": "desktop",
       "page": "/pages/routes.html",
       "feature": "catalog",
@@ -130,13 +130,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "bf27df19e800fe7573434c218ba3c319c8208d3c584c8c890a3fe5642d8383a2",
-      "bytes": 317637
+      "sha256": "26cb9b39ed653afec8567c0ec0d589a0d0eda8095974fc7aac37dff58f39ae4c",
+      "bytes": 236773
     },
     {
       "id": "catalog-mobile",
       "file": "04-catalog-mobile.jpg",
-      "relativePath": "screenshots/run-001/04-catalog-mobile.jpg",
+      "relativePath": "screenshots/run-002/04-catalog-mobile.jpg",
       "state": "mobile",
       "page": "/pages/routes.html",
       "feature": "catalog",
@@ -150,13 +150,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "9220f8e32fd3c6d0cc4f71db0ffd2528603e12f82f250d3322dd4ee8d6a790ef",
-      "bytes": 204896
+      "sha256": "5fbd0239bd42f20673ff77f12de12d2654781b463b72d65b7382ea760dfa3e1a",
+      "bytes": 143183
     },
     {
       "id": "catalog-search-results",
       "file": "05-catalog-search-results.jpg",
-      "relativePath": "screenshots/run-001/05-catalog-search-results.jpg",
+      "relativePath": "screenshots/run-002/05-catalog-search-results.jpg",
       "state": "search results",
       "page": "/pages/routes.html",
       "feature": "search",
@@ -170,13 +170,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "c785f723ea796282c239efd299a322f23d3367d6136241bd42fe9e4e20368dab",
-      "bytes": 128372
+      "sha256": "c4afc2a115ffaae5a722e9256e01e06341f1653adb60ee41d5dd83bbd54a861e",
+      "bytes": 110437
     },
     {
       "id": "catalog-filter",
       "file": "06-catalog-filter.jpg",
-      "relativePath": "screenshots/run-001/06-catalog-filter.jpg",
+      "relativePath": "screenshots/run-002/06-catalog-filter.jpg",
       "state": "filter applied",
       "page": "/pages/routes.html",
       "feature": "filter",
@@ -190,13 +190,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "0a8f74d3bbaa7a64c9a08580c64e30c84df9491125829925067089a665756801",
-      "bytes": 153709
+      "sha256": "1a9919594d20fbee23a5ecbf140aea54db881ce4cb937c3333f4a4017b9b014a",
+      "bytes": 128727
     },
     {
       "id": "catalog-empty-state",
       "file": "07-catalog-empty-state.jpg",
-      "relativePath": "screenshots/run-001/07-catalog-empty-state.jpg",
+      "relativePath": "screenshots/run-002/07-catalog-empty-state.jpg",
       "state": "empty state",
       "page": "/pages/routes.html",
       "feature": "search",
@@ -210,13 +210,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "49530cebbda958c178bec9c2aa0796c9f6bfb28f7920156a7e72e738ccf12329",
-      "bytes": 119287
+      "sha256": "6ea0821edb5b3956943284569a04f0e15ad2fd33cbeb017b3919836937ce7daa",
+      "bytes": 118975
     },
     {
       "id": "catalog-quick-look-modal",
       "file": "08-catalog-quick-look-modal.jpg",
-      "relativePath": "screenshots/run-001/08-catalog-quick-look-modal.jpg",
+      "relativePath": "screenshots/run-002/08-catalog-quick-look-modal.jpg",
       "state": "modal open",
       "page": "/pages/routes.html",
       "feature": "quick look dialog",
@@ -230,13 +230,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "8aa0d4d00db16a841844a9facc9257e5b3ee2c2146166a0a9317731e5564ed4a",
-      "bytes": 95579
+      "sha256": "7ad986df9cc88dc63957a986feb4d220a17bfdba9d2fd3215aa4cfdb26fd9899",
+      "bytes": 115997
     },
     {
       "id": "tray-empty-desktop",
       "file": "09-tray-empty-desktop.jpg",
-      "relativePath": "screenshots/run-001/09-tray-empty-desktop.jpg",
+      "relativePath": "screenshots/run-002/09-tray-empty-desktop.jpg",
       "state": "empty drawer",
       "page": "/pages/routes.html",
       "feature": "tray drawer",
@@ -250,13 +250,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "275477e861ce47a998f0c96f14e13cabd4d54c3b2472822c490719ad2f08e200",
-      "bytes": 77059
+      "sha256": "62c4f32e6c02406013ca05714fdc8e759e2a93e1cdfc0dec55549d93815cdd47",
+      "bytes": 110824
     },
     {
       "id": "tray-filled-desktop",
       "file": "10-tray-filled-desktop.jpg",
-      "relativePath": "screenshots/run-001/10-tray-filled-desktop.jpg",
+      "relativePath": "screenshots/run-002/10-tray-filled-desktop.jpg",
       "state": "filled drawer",
       "page": "/pages/routes.html",
       "feature": "tray drawer",
@@ -270,13 +270,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "84febc3ee56aff7c2734baf3d260d805fbf041d33a0103242c2004cac26883a9",
-      "bytes": 76910
+      "sha256": "3fc805ee8eca59489cfaaa9a1b13ea26c33990a388541d6ba005495fbf28e6cf",
+      "bytes": 107784
     },
     {
       "id": "catalog-favorites",
       "file": "11-catalog-favorites.jpg",
-      "relativePath": "screenshots/run-001/11-catalog-favorites.jpg",
+      "relativePath": "screenshots/run-002/11-catalog-favorites.jpg",
       "state": "favorite saved",
       "page": "/pages/routes.html",
       "feature": "favorites",
@@ -290,13 +290,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "1785cb03c11a5bf1e7824711945da620f7fa4f1fbb5dfe545e2d1744a072c7ee",
-      "bytes": 319900
+      "sha256": "2bf8f1336fa121b657454cb5688138aa930847a7c4ff8683865e5731767882dc",
+      "bytes": 238953
     },
     {
       "id": "detail-desktop",
       "file": "12-detail-desktop.jpg",
-      "relativePath": "screenshots/run-001/12-detail-desktop.jpg",
+      "relativePath": "screenshots/run-002/12-detail-desktop.jpg",
       "state": "desktop",
       "page": "/pages/routes/river-loop-42.html",
       "feature": "item detail",
@@ -310,13 +310,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "0648e2f2f3e6506f0005876a38a7b0c795008bd491fd5d7c0ec8b41fda3a35c8",
-      "bytes": 256935
+      "sha256": "c31d0099263bd451b12802e3e696d93d377a3b9c1e2fed9bf23afc6ed4075c62",
+      "bytes": 270824
     },
     {
       "id": "detail-mobile",
       "file": "13-detail-mobile.jpg",
-      "relativePath": "screenshots/run-001/13-detail-mobile.jpg",
+      "relativePath": "screenshots/run-002/13-detail-mobile.jpg",
       "state": "mobile",
       "page": "/pages/routes/river-loop-42.html",
       "feature": "item detail",
@@ -330,13 +330,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "7b2ac9e166b847e3f52000948df316c8b45364456cbce9421a90982633cae691",
-      "bytes": 177318
+      "sha256": "c402cc50df4eca566ba612f7b43f9983c37b2fe0f4b7a36eabc2b9f2cb2f9077",
+      "bytes": 150802
     },
     {
       "id": "journal-index",
       "file": "14-journal-index.jpg",
-      "relativePath": "screenshots/run-001/14-journal-index.jpg",
+      "relativePath": "screenshots/run-002/14-journal-index.jpg",
       "state": "desktop",
       "page": "/pages/journal.html",
       "feature": "journal index",
@@ -350,13 +350,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "07981ab467d26eda8375fcd3b4e09284a9cb403a2f12b96286f6fe48f11e58a7",
-      "bytes": 228782
+      "sha256": "50e8ca3e629d94ecd7a4716f58e2d7786df56cf147f0f59cb4f2492305e53840",
+      "bytes": 226337
     },
     {
       "id": "journal-post",
       "file": "15-journal-post.jpg",
-      "relativePath": "screenshots/run-001/15-journal-post.jpg",
+      "relativePath": "screenshots/run-002/15-journal-post.jpg",
       "state": "desktop",
       "page": "/pages/journal/why-we-ride-together.html",
       "feature": "journal article",
@@ -370,13 +370,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "e69877c8f561364131319b57aad8e22021911ef60ea78abec13c4b73aa6885dd",
-      "bytes": 141542
+      "sha256": "d0068db3e173c889b9674563d9dd3c2d3a10f974376a73e22f2ec19681599857",
+      "bytes": 226420
     },
     {
       "id": "rides-desktop",
       "file": "16-rides-desktop.jpg",
-      "relativePath": "screenshots/run-001/16-rides-desktop.jpg",
+      "relativePath": "screenshots/run-002/16-rides-desktop.jpg",
       "state": "desktop",
       "page": "/pages/rides.html",
       "feature": "rides",
@@ -390,13 +390,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "33d762d6ddf15d91a1b06f8eb365ff5f46599ca5c9d5818923262f748fef0230",
-      "bytes": 140365
+      "sha256": "a8ab21c4e17894209f636367f17862d0546c3b3cbd2808d69618fb2ae54609a3",
+      "bytes": 149188
     },
     {
       "id": "join-desktop",
       "file": "17-join-desktop.jpg",
-      "relativePath": "screenshots/run-001/17-join-desktop.jpg",
+      "relativePath": "screenshots/run-002/17-join-desktop.jpg",
       "state": "desktop",
       "page": "/pages/join.html",
       "feature": "join",
@@ -410,20 +410,20 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "f224b7e54c8e3331caa1b3e8cbf0f5a151f64425adbfe43404908c502b3c0fa1",
-      "bytes": 142421
+      "sha256": "e2422b890b58fe8ad2d73c709ff042ef22ab801d33e4c3c9b909f71b731da6b9",
+      "bytes": 151819
     }
   ],
   "latest": {
-    "runId": "run-001",
-    "revision": 1,
+    "runId": "run-002",
+    "revision": 2,
     "status": "verified",
     "packageScore": 100,
     "score": 100,
-    "runAt": "2026-12-16T12:40:49.735306Z",
-    "markdownSha256": "865b5d58c9866cf322309c627ec48fc9ca00ca07c473ad9dfbbd23dd0a48ce67",
-    "pdfSha256": "e92f5026f2d7388343bb17de97087deed5d428e55206e45c751576c0377b2c14",
-    "seal": "ca01a16947c4c7a819f99b0d46c03a3f7a4b2cdea4cc47f850c8b49e33c097a8"
+    "runAt": "2026-12-16T21:59:31.164723Z",
+    "markdownSha256": "0b018135dd511a3312f71e2173edc9c011d7613c91a943cee5784863b50b1ab7",
+    "pdfSha256": "311716a92cd98cf390d431a2930335d1c638eb4a1f846a0eeb9a7c7e2222bc61",
+    "seal": "dd8f8ca45d62a06e0d0d74d709b9f5c0f5ff80dab0ee2dd438638e6cac194d5f"
   },
   "summary": {
     "total": 17,
@@ -442,11 +442,19 @@
       "runId": "run-001",
       "date": "2026-12-16T12:40:49.735306Z",
       "summary": "Initial sealed verification package with 17 reviewed screenshots."
+    },
+    {
+      "revision": 2,
+      "status": "verified",
+      "score": 100,
+      "runId": "run-002",
+      "date": "2026-12-16T21:59:31.164723Z",
+      "summary": "Revision 2 replaces the shared template with a bespoke original design and recaptures 17 reviewed screenshots."
     }
   ],
   "seal": {
     "algorithm": "sha256",
-    "digest": "ca01a16947c4c7a819f99b0d46c03a3f7a4b2cdea4cc47f850c8b49e33c097a8",
+    "digest": "dd8f8ca45d62a06e0d0d74d709b9f5c0f5ff80dab0ee2dd438638e6cac194d5f",
     "covers": "scope, run, revision, status, package score, screenshot hashes and scores"
   }
 }
