@@ -1,0 +1,18 @@
+{
+  "name": "w0021-urban-cycling-club",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Design stock urban cycling club site with route catalog, ride schedule, journal, join info, and ride plan tray.",
+  "scripts": {
+    "serve": "python3 -m http.server 4330 --bind 127.0.0.1",
+    "render:items": "node scripts/tools/render-items.js && python3 scripts/tools/optimize-items.py",
+    "test": "playwright test --config tests/playwright.config.js",
+    "test:headed": "playwright test --config tests/playwright.config.js --headed"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.65.2",
+    "three": "0.187.0"
+  },
+  "author": "gtkrshnaaa"
+}
