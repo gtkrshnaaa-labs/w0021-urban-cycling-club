@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <base href="./" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cadence Urban Cycling Club | Urban cycling club and ride route guide</title>
+    <meta name="description" content="Design stock urban cycling club site with route catalog, ride schedule, journal, join info, and ride plan tray." />
+    <meta name="author" content="gtkrshnaaa" />
+    <meta name="creator" content="gtkrshnaaa" />
+    <meta name="publisher" content="gtkrshnaaa" />
+    <link rel="author" href="https://github.com/gtkrshnaaa" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="src/styles/site.css" />
+  </head>
+  <body data-page="home" data-nav="home">
+    <a href="#main-content" class="skip-link">Skip to content</a>
+    <header id="site-header" class="site-header"></header>
+
+    <main id="main-content" class="page-main" tabindex="-1">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__inner">
+          <div class="hero__copy">
+            <p class="eyebrow">Urban cycling club</p>
+            <h1 id="hero-title">Ride out of the city, be home for lunch.</h1>
+            <p class="lede">Cadence Club runs weekly rides from the shop door, a route book of eight tested loops, and a repair stand that is open to members after dark.</p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="pages/routes.html">Open the route book</a>
+              <a class="btn btn--ghost" href="pages/rides.html">See club rides</a>
+            </div>
+          </div>
+          <div class="hero__media" style="--tint: #dbe7ff">
+            <img src="assets/images/items/river-loop-42.png" alt="River Loop 42" width="720" height="720" decoding="async" />
+            <span class="badge">Club favorite</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="featured-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Featured</p>
+            <h2 id="featured-title">Start with three Cadence Club picks.</h2>
+          </div>
+          <a class="text-link" href="pages/routes.html">View all</a>
+        </div>
+        <div id="featured-grid" class="item-grid item-grid--three"></div>
+      </section>
+
+      <section class="story-band" aria-labelledby="story-title">
+        <div class="story-band__inner">
+          <div>
+            <p class="eyebrow">About the Cadence Club list</p>
+            <h2 id="story-title">A club built around the route, not the race.</h2>
+            <p>We ride together at a steady pace, stop for coffee, and fix punctures at the curb. The route book is the same set of loops we ride every month.</p>
+            <a class="text-link" href="pages/journal.html">Read ride reports</a>
+          </div>
+          <dl class="fact-row"><div><dt>Shop</dt><dd>Tue to Sun, 09:00</dd></div><div><dt>Club rides</dt><dd>Wed, Sat, Sun</dd></div><div><dt>Route book</dt><dd>Eight tested loops</dd></div></dl>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="home-journal-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Ride journal</p>
+            <h2 id="home-journal-title">Reports from the road and the repair stand.</h2>
+          </div>
+          <a class="text-link" href="pages/journal.html">Read all notes</a>
+        </div>
+        <div id="journal-preview" class="journal-preview"></div>
+      </section>
+
+      <section class="visit-band" aria-labelledby="visit-title">
+        <div class="visit-band__inner">
+          <div>
+            <p class="eyebrow">Visit</p>
+            <h2 id="visit-title">The map board is by the shop door.</h2>
+            <p>Meet at the counter ten minutes before a ride, or ask for a cue sheet for any route and ride it at your own pace.</p>
+          </div>
+          <div class="visit-band__meta">
+            <div><span>Shop</span><strong>3 Gear Lane</strong></div><div><span>Weekly rides</span><strong>Wed 18:00, Sat 08:00</strong></div>
+            <a class="btn btn--primary btn--sm" href="pages/join.html">Join the club</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer" class="site-footer"></footer>
+    <div id="item-modal" class="modal-backdrop" aria-hidden="true"></div>
+    <div id="tray-drawer" class="drawer-backdrop" aria-hidden="true"></div>
+    <div id="live-toast" class="live-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="src/data/site.data.js" defer></script>
+    <script src="src/data/items.data.js" defer></script>
+    <script src="src/data/blog.data.js" defer></script>
+    <script src="src/state/store.js" defer></script>
+    <script src="src/lib/focus-trap.js" defer></script>
+    <script src="src/components/cards.js" defer></script>
+    <script src="src/components/header.js" defer></script>
+    <script src="src/components/footer.js" defer></script>
+    <script src="src/components/modal.js" defer></script>
+    <script src="src/components/drawer.js" defer></script>
+    <script src="src/pages/home.js" defer></script>
+    <script src="src/pages/catalog.js" defer></script>
+    <script src="src/pages/detail.js" defer></script>
+    <script src="src/pages/journal.js" defer></script>
+    <script src="src/pages/info.js" defer></script>
+    <script src="src/main.js" defer></script>
+  </body>
+</html>

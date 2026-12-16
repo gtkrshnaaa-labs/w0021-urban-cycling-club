@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <base href="../" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Club Rides | Cadence Club</title>
+    <meta name="description" content="Design stock urban cycling club site with route catalog, ride schedule, journal, join info, and ride plan tray." />
+    <meta name="author" content="gtkrshnaaa" />
+    <meta name="creator" content="gtkrshnaaa" />
+    <meta name="publisher" content="gtkrshnaaa" />
+    <link rel="author" href="https://github.com/gtkrshnaaa" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="src/styles/site.css" />
+  </head>
+  <body data-page="rides" data-nav="rides">
+    <a href="#main-content" class="skip-link">Skip to content</a>
+    <header id="site-header" class="site-header"></header>
+
+    <main id="main-content" class="page-main" tabindex="-1">
+      <section class="page-hero">
+        <p class="eyebrow">Weekly rides</p>
+        <h1>Three steady rides every week.</h1>
+        <p class="lede">No membership needed for your first ride. Just bring a working bike, a helmet, and water.</p>
+      </section>
+      <section class="section info-section" aria-label="Club Rides">
+        <div class="info-block">
+          <h2>Ride calendar</h2>
+          <p>All rides meet at the shop counter ten minutes before the start time.</p>
+          <div class="info-cards"><article class="info-card"><h3>Wednesday 18:00</h3><p>Hill repeats or the Night Ring loop, 1 hour.</p></article><article class="info-card"><h3>Saturday 08:00</h3><p>Gravel or long route, 2.5 to 3 hours with a cafe stop.</p></article><article class="info-card"><h3>Sunday 09:00</h3><p>River Loop 42, relaxed pace, back for lunch.</p></article></div>
+        </div>
+        <div class="info-block">
+          <h2>What to bring</h2>
+          <p>A well maintained bike, a helmet, a spare tube and pump, a refillable bottle, and a small snack.</p>
+          <ul class="info-list"><li>Helmets required on every club ride</li><li>Front and rear lights for evening rides</li><li>Punctures fixed together at the curb</li></ul>
+        </div>
+        <div class="info-block">
+          <h2>Weather</h2>
+          <p>Rides run in light rain and pause only in ice or storms. Check the map board or the shop phone message for a weather cancel.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer" class="site-footer"></footer>
+    <div id="item-modal" class="modal-backdrop" aria-hidden="true"></div>
+    <div id="tray-drawer" class="drawer-backdrop" aria-hidden="true"></div>
+    <div id="live-toast" class="live-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="src/data/site.data.js" defer></script>
+    <script src="src/data/items.data.js" defer></script>
+    <script src="src/data/blog.data.js" defer></script>
+    <script src="src/state/store.js" defer></script>
+    <script src="src/lib/focus-trap.js" defer></script>
+    <script src="src/components/cards.js" defer></script>
+    <script src="src/components/header.js" defer></script>
+    <script src="src/components/footer.js" defer></script>
+    <script src="src/components/modal.js" defer></script>
+    <script src="src/components/drawer.js" defer></script>
+    <script src="src/pages/home.js" defer></script>
+    <script src="src/pages/catalog.js" defer></script>
+    <script src="src/pages/detail.js" defer></script>
+    <script src="src/pages/journal.js" defer></script>
+    <script src="src/pages/info.js" defer></script>
+    <script src="src/main.js" defer></script>
+  </body>
+</html>
