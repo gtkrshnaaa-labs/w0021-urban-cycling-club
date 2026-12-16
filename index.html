@@ -14,77 +14,56 @@
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Khand:wght@500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="src/styles/site.css" />
   </head>
   <body data-page="home" data-nav="home">
     <a href="#main-content" class="skip-link">Skip to content</a>
     <header id="site-header" class="site-header"></header>
 
-    <main id="main-content" class="page-main" tabindex="-1">
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero__inner">
-          <div class="hero__copy">
-            <p class="eyebrow">Urban cycling club</p>
-            <h1 id="hero-title">Ride out of the city, be home for lunch.</h1>
-            <p class="lede">Cadence Club runs weekly rides from the shop door, a route book of eight tested loops, and a repair stand that is open to members after dark.</p>
-            <div class="hero__actions">
-              <a class="btn btn--primary" href="pages/routes.html">Open the route book</a>
-              <a class="btn btn--ghost" href="pages/rides.html">See club rides</a>
-            </div>
-          </div>
-          <div class="hero__media" style="--tint: #dbe7ff">
-            <img src="assets/images/items/river-loop-42.png" alt="River Loop 42" width="720" height="720" decoding="async" />
-            <span class="badge">Club favorite</span>
-          </div>
+        <main id="main-content" class="page-main" tabindex="-1">
+      <section class="cy-hero" aria-labelledby="hero-title">
+        <div class="cy-hero__copy">
+          <p class="eyebrow">Urban cycling club</p>
+          <h1 id="hero-title">Ride out of the city, be home for lunch.</h1>
+          <p class="lede">Cadence Club runs weekly rides from the shop door, a route book of eight tested loops, and a repair stand that is open to members after dark.</p>
+          <div class="hero__actions"><a class="btn btn--primary" href="pages/routes.html">Open the route book</a><a class="btn btn--ghost" href="pages/rides.html">See club rides</a></div>
         </div>
+        <figure class="cy-hero__screen" style="--tint: #dbe7ff">
+          <span class="cy-hud-label">ROUTE 01 / LIVE</span>
+          <img src="assets/images/items/river-loop-42.png" alt="River Loop 42" width="720" height="720" decoding="async" />
+          <figcaption><strong>River Loop 42</strong><span>Club favorite</span></figcaption>
+        </figure>
+        <dl class="cy-hero__stats">
+          <div><dt>Distance</dt><dd>42 km</dd></div>
+          <div><dt>Elevation</dt><dd>180 m</dd></div>
+          <div><dt>Ride time</dt><dd>2h 10m</dd></div>
+          <div><dt>Surface</dt><dd>Cycle path</dd></div>
+        </dl>
       </section>
-
-      <section class="section" aria-labelledby="featured-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">Featured</p>
-            <h2 id="featured-title">Start with three Cadence Club picks.</h2>
-          </div>
-          <a class="text-link" href="pages/routes.html">View all</a>
-        </div>
+      <div class="cy-ticker" aria-hidden="true"><span>River Loop 42</span><span>Hill Switchback 620 m</span><span>Canal Gravel 56</span><span>Night Ring 19</span><span>Harbor Head 64</span></div>
+      <section class="cy-routes" aria-labelledby="featured-title">
+        <div class="section-heading"><div><p class="eyebrow">Route book</p><h2 id="featured-title">Start with three Cadence Club picks.</h2></div><a class="text-link" href="pages/routes.html">Open all routes</a></div>
         <div id="featured-grid" class="item-grid item-grid--three"></div>
       </section>
-
-      <section class="story-band" aria-labelledby="story-title">
-        <div class="story-band__inner">
-          <div>
-            <p class="eyebrow">About the Cadence Club list</p>
-            <h2 id="story-title">A club built around the route, not the race.</h2>
-            <p>We ride together at a steady pace, stop for coffee, and fix punctures at the curb. The route book is the same set of loops we ride every month.</p>
-            <a class="text-link" href="pages/journal.html">Read ride reports</a>
-          </div>
-          <dl class="fact-row"><div><dt>Shop</dt><dd>Tue to Sun, 09:00</dd></div><div><dt>Club rides</dt><dd>Wed, Sat, Sun</dd></div><div><dt>Route book</dt><dd>Eight tested loops</dd></div></dl>
+      <section class="cy-board" aria-labelledby="cy-board-title">
+        <div class="cy-board__head"><p class="eyebrow">Departures</p><h2 id="cy-board-title">This week from the shop door.</h2></div>
+        <div class="cy-board__rows">
+          <div><span>Wed 18:00</span><strong>Hill Switchback repeats</strong><em>1 hour / lights required</em><b>Club ride</b></div>
+          <div><span>Sat 08:00</span><strong>Canal Gravel 56</strong><em>3 hours / cafe stop</em><b>Gravel</b></div>
+          <div><span>Sun 09:00</span><strong>River Loop 42</strong><em>Relaxed pace / back for lunch</em><b>Easy</b></div>
         </div>
       </section>
-
-      <section class="section" aria-labelledby="home-journal-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">Ride journal</p>
-            <h2 id="home-journal-title">Reports from the road and the repair stand.</h2>
-          </div>
-          <a class="text-link" href="pages/journal.html">Read all notes</a>
-        </div>
+      <section class="cy-journal" aria-labelledby="home-journal-title">
+        <div class="section-heading"><div><p class="eyebrow">Ride journal</p><h2 id="home-journal-title">Reports from the road and the repair stand.</h2></div><a class="text-link" href="pages/journal.html">Read the ride log</a></div>
         <div id="journal-preview" class="journal-preview"></div>
       </section>
-
-      <section class="visit-band" aria-labelledby="visit-title">
-        <div class="visit-band__inner">
-          <div>
-            <p class="eyebrow">Visit</p>
-            <h2 id="visit-title">The map board is by the shop door.</h2>
-            <p>Meet at the counter ten minutes before a ride, or ask for a cue sheet for any route and ride it at your own pace.</p>
-          </div>
-          <div class="visit-band__meta">
-            <div><span>Shop</span><strong>3 Gear Lane</strong></div><div><span>Weekly rides</span><strong>Wed 18:00, Sat 08:00</strong></div>
-            <a class="btn btn--primary btn--sm" href="pages/join.html">Join the club</a>
-          </div>
+      <section class="cy-join" aria-labelledby="visit-title">
+        <div class="cy-join__card">
+          <p class="eyebrow">Ride with us</p>
+          <h2 id="visit-title">The map board is by the shop door.</h2>
+          <p>Meet at the counter ten minutes before a ride, or ask for a cue sheet for any route and ride it at your own pace.</p>
+          <div class="cy-join__meta"><div><span>Shop</span><strong>3 Gear Lane</strong></div><div><span>Weekly rides</span><strong>Wed 18:00, Sat 08:00</strong></div><a class="btn btn--primary btn--sm" href="pages/join.html">Join the club</a></div>
         </div>
       </section>
     </main>
